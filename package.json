@@ -17,10 +17,10 @@
     "node": ">=18.0.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "html-validate": "^11.22.1",
+    "@playwright/test": "^1.65.2",
+    "html-validate": "^11.24.0",
     "linkinator": "^8.1.0",
-    "mapshaper": "^0.8.10",
+    "mapshaper": "^0.8.17",
     "pa11y-ci": "^5.0.0",
     "serve": "^14.2.8"
   }
