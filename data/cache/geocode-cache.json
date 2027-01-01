@@ -4765,5 +4765,96 @@
     "region_name": "Nouvelle-Aquitaine",
     "country": "France",
     "country_code": "fr"
+  },
+  "38.115686,13.361463": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "38.034998,14.021222": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "37.933211,13.667706": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "37.566310,14.266345": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "37.292366,13.593701": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "37.508675,13.078275": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "38.037780,12.587927": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "38.017428,12.536446": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "37.999688,12.332071": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "38.070284,12.817913": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "38.122363,12.785063": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "37.289967,13.472762": {
+    "osm_type": "relation",
+    "osm_id": 39152,
+    "region_name": "Sicilia",
+    "country": "Italia",
+    "country_code": "it"
+  },
+  "53.480759,-2.242631": {
+    "osm_type": "relation",
+    "osm_id": 58447,
+    "region_name": "England",
+    "country": "United Kingdom",
+    "country_code": "gb"
   }
 }
