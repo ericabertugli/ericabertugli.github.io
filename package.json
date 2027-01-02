@@ -20,7 +20,7 @@
     "@playwright/test": "^1.66.1",
     "html-validate": "^11.30.0",
     "linkinator": "^8.1.0",
-    "mapshaper": "^0.8.26",
+    "mapshaper": "^0.8.39",
     "pa11y-ci": "^5.0.0",
     "serve": "^14.2.8"
   }
